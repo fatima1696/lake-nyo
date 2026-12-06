@@ -5,7 +5,7 @@ on:
       frames:
         description: 'Frame range for a test render (e.g. 1500-1650). Empty = full video.'
         required: false
-        default: 'Empty'
+        default: ''
       voice:
         description: 'edge-tts voice'
         required: false
